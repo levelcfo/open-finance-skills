@@ -1,5 +1,7 @@
 # Level Open Finance
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-levelcfo-open-finance-skills-c391d1bc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-levelcfo-open-finance-skills-c391d1bc)
+
 [![AgentShield Security](https://merx.help/badge/A+.svg)](https://merx.help/shield)
 
 [![Level Open Finance on AI Agents Listing](https://aiagentslisting.com/level-open-finance/badge.svg?claim=44ad0cf59b67a20cddc49dc1a0bea8ac)](https://aiagentslisting.com/mcp/level-open-finance)
